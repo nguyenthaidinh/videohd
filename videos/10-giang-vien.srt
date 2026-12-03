@@ -1,0 +1,79 @@
+1
+00:00:00,150 --> 00:00:13,466
+Trong khu vực Giảng viên, tìm theo tên hoặc mã lớp.
+
+2
+00:00:13,546 --> 00:00:30,516
+Bấm Vào lớp dạy, rồi chọn tên lớp để mở không gian giảng dạy.
+
+3
+00:00:31,146 --> 00:00:38,950
+Mở Người học để tra cứu danh sách và kiểm tra học viên trong lớp.
+
+4
+00:00:39,030 --> 00:00:45,258
+Dùng ô tìm kiếm và bộ lọc khi có nhiều học viên.
+
+5
+00:00:45,888 --> 00:00:50,543
+Mở Phân nhóm để lập đợt chia nhóm cho lớp.
+
+6
+00:00:50,623 --> 00:00:55,761
+Đặt tên trong mục Tạo đợt nhóm, sau đó bấm Tạo grouping.
+
+7
+00:00:56,391 --> 00:01:03,773
+Vào Nội dung, chọn Thêm bài học rồi nhập tiêu đề.
+
+8
+00:01:03,853 --> 00:01:11,913
+Chọn bản nháp khi đang soạn. Bấm Tạo bài học để lưu.
+
+9
+00:01:11,993 --> 00:01:22,766
+Trong bài vừa tạo, mở Thêm học liệu vào Unit này và chọn loại học liệu.
+
+10
+00:01:23,396 --> 00:01:27,079
+Trong Nội dung, bấm Thêm đánh giá để chuẩn bị bài giao.
+
+11
+00:01:27,159 --> 00:01:31,783
+Nhập tiêu đề, chọn nguồn bài và kiểm tra hình thức làm bài, hạn nộp.
+
+12
+00:01:31,863 --> 00:01:36,801
+Xem nhóm video Tạo đề để biết cách soạn đề ngoại ngữ, IELTS, TOEIC và Cambridge.
+
+13
+00:01:37,432 --> 00:01:45,169
+Mở Thông báo, nhập tiêu đề và nội dung cần gửi cho lớp.
+
+14
+00:01:45,249 --> 00:01:56,594
+Dùng Lưu nháp khi đang soạn. Khi đã kiểm tra nội dung, có thể lên lịch hoặc phát hành.
+
+15
+00:01:57,224 --> 00:02:03,908
+Vào Thảo luận để soạn chủ đề trao đổi với lớp.
+
+16
+00:02:03,988 --> 00:02:11,901
+Điền tiêu đề, nội dung, kiểm tra phạm vi hiển thị rồi lưu.
+
+17
+00:02:12,531 --> 00:02:16,889
+Vào Chấm bài để mở bảng điểm của lớp.
+
+18
+00:02:16,969 --> 00:02:24,632
+Khi lớp có bài nộp, chọn bài đánh giá tương ứng để xem và chấm theo quyền được cấp.
+
+19
+00:02:25,262 --> 00:02:29,885
+Mở Báo cáo để xem hoạt động và tiến độ học tập.
+
+20
+00:02:29,965 --> 00:02:34,980
+Dùng bộ lọc để tra cứu theo học viên, Unit hoặc học liệu.

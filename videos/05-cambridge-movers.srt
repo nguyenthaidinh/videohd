@@ -1,0 +1,49 @@
+﻿1
+00:00:00,200 --> 00:00:01,959
+Mở Cambridge Studio.
+
+2
+00:00:01,959 --> 00:00:05,173
+Đặt tên bộ đề, chọn cấp độ A1 Movers.
+
+3
+00:00:05,173 --> 00:00:10,695
+Chọn Luyện từng phần để soạn một phần riêng, hoặc Đề luyện đầy đủ để theo
+cấu trúc toàn đề.
+
+4
+00:00:11,440 --> 00:00:13,035
+Bấm Tạo và soạn đề.
+
+5
+00:00:13,035 --> 00:00:16,304
+Chọn kỹ năng và số phần trong danh sách Các phần thi.
+
+6
+00:00:16,304 --> 00:00:19,481
+Mỗi phần hiển thị yêu cầu riêng và những trường phù hợp.
+
+7
+00:00:20,240 --> 00:00:22,490
+Mở phần Đọc và Viết, Part hai.
+
+8
+00:00:22,490 --> 00:00:24,758
+Nhập lời thoại đầu rồi thêm các lời đáp.
+
+9
+00:00:24,758 --> 00:00:27,590
+Chọn mã của phương án đúng ở ô Đáp án đúng.
+
+10
+00:00:28,360 --> 00:00:30,446
+Bấm Lưu Part để lưu thay đổi.
+
+11
+00:00:30,446 --> 00:00:33,315
+Chọn Xem trước Part đã lưu để đọc lại nội dung.
+
+12
+00:00:33,315 --> 00:00:37,983
+Với đề đầy đủ, dùng Rà cấu trúc toàn đề để kiểm các phần còn thiếu.
+

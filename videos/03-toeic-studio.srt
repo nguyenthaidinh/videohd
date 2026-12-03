@@ -1,0 +1,200 @@
+﻿1
+00:00:00,200 --> 00:00:01,468
+TOEIC Studio.
+
+2
+00:00:01,468 --> 00:00:07,227
+Bấm Tạo bộ đề, giữ phạm vi Đề của tôi cho ví dụ này rồi chọn loại
+Listening & Reading.
+
+3
+00:00:08,000 --> 00:00:12,214
+Với bộ Nghe và Đọc, chọn mẫu đầy đủ các Part từ một đến bảy.
+
+4
+00:00:12,214 --> 00:00:14,064
+Mỗi Part dùng đúng cấu trúc.
+
+5
+00:00:14,064 --> 00:00:16,514
+Các Part sáu và bảy có thêm phần bài đọc.
+
+6
+00:00:17,280 --> 00:00:20,985
+Khi điền mẫu Excel, giữ tên trang tính và cấu trúc cột.
+
+7
+00:00:20,985 --> 00:00:24,453
+Điền phần thi, nhóm câu, câu hỏi và đáp án.
+
+8
+00:00:24,453 --> 00:00:28,266
+Ở ví dụ này, mình dùng nội dung minh họa có sẵn trong mẫu.
+
+9
+00:00:29,040 --> 00:00:30,654
+Bấm Import Excel.
+
+10
+00:00:30,654 --> 00:00:33,685
+Đọc thông báo xác nhận vì phần trùng sẽ được cập nhật.
+
+11
+00:00:33,685 --> 00:00:39,590
+Sau khi nhập, xem thông báo số phần tạo hoặc cập nhật và kiểm lại nội
+dung trong danh sách bên dưới.
+
+12
+00:00:40,360 --> 00:00:41,628
+TOEIC Studio.
+
+13
+00:00:41,628 --> 00:00:47,151
+Bấm Tạo bộ đề, giữ phạm vi Đề của tôi cho ví dụ này rồi chọn loại
+Listening only.
+
+14
+00:00:47,920 --> 00:00:52,425
+Với đề chỉ Nghe, chọn mẫu Listening cho các Part từ một đến bốn.
+
+15
+00:00:52,425 --> 00:00:57,456
+Khi hoàn tất nhập câu hỏi, mở Part tương ứng để bổ sung audio và ảnh nếu
+cần.
+
+16
+00:00:58,200 --> 00:01:00,159
+Dùng đúng mẫu Word của hệ thống.
+
+17
+00:01:00,159 --> 00:01:05,009
+Khi soạn, giữ dòng nhận diện và các nhãn, điền nội dung vào cột bên phải.
+
+18
+00:01:05,009 --> 00:01:08,495
+Ở đây, mình dùng các câu minh họa có sẵn trong mẫu.
+
+19
+00:01:09,240 --> 00:01:10,472
+Bấm Import Word.
+
+20
+00:01:10,472 --> 00:01:13,504
+Đọc thông báo xác nhận vì phần trùng sẽ được cập nhật.
+
+21
+00:01:13,504 --> 00:01:19,408
+Sau khi nhập, xem thông báo số phần tạo hoặc cập nhật và kiểm lại nội
+dung trong danh sách bên dưới.
+
+22
+00:01:20,160 --> 00:01:21,428
+TOEIC Studio.
+
+23
+00:01:21,428 --> 00:01:26,824
+Bấm Tạo bộ đề, giữ phạm vi Đề của tôi cho ví dụ này rồi chọn loại Reading
+only.
+
+24
+00:01:27,600 --> 00:01:31,614
+Với đề chỉ Đọc, chọn mẫu Reading cho các Part năm đến bảy.
+
+25
+00:01:31,614 --> 00:01:34,209
+Điền câu, các phương án và đáp án.
+
+26
+00:01:34,209 --> 00:01:37,441
+Điền bài đọc của Part sáu và bảy đúng khối trong mẫu.
+
+27
+00:01:38,200 --> 00:01:41,905
+Khi điền mẫu Excel, giữ tên trang tính và cấu trúc cột.
+
+28
+00:01:41,905 --> 00:01:45,373
+Điền phần thi, nhóm câu, câu hỏi và đáp án.
+
+29
+00:01:45,373 --> 00:01:49,186
+Ở ví dụ này, mình dùng nội dung minh họa có sẵn trong mẫu.
+
+30
+00:01:49,960 --> 00:01:51,574
+Bấm Import Excel.
+
+31
+00:01:51,574 --> 00:01:54,605
+Đọc thông báo xác nhận vì phần trùng sẽ được cập nhật.
+
+32
+00:01:54,605 --> 00:02:00,510
+Sau khi nhập, xem thông báo số phần tạo hoặc cập nhật và kiểm lại nội
+dung trong danh sách bên dưới.
+
+33
+00:02:01,280 --> 00:02:02,548
+TOEIC Studio.
+
+34
+00:02:02,548 --> 00:02:08,325
+Bấm Tạo bộ đề, giữ phạm vi Đề của tôi cho ví dụ này rồi chọn loại
+Speaking & Writing.
+
+35
+00:02:09,080 --> 00:02:11,366
+Màn này cho tạo bộ đề Nói và Viết.
+
+36
+00:02:11,366 --> 00:02:16,889
+Các mẫu Excel và Word hiện dành cho cấu trúc Nghe và Đọc, từ Part một đến
+Part bảy.
+
+37
+00:02:16,889 --> 00:02:20,521
+Vì vậy, thao tác ở ví dụ này dừng ở việc tạo bộ đề.
+
+38
+00:02:21,280 --> 00:02:22,548
+TOEIC Studio.
+
+39
+00:02:22,548 --> 00:02:28,198
+Bấm Tạo bộ đề, giữ phạm vi Đề của tôi cho ví dụ này rồi chọn loại Custom
+practice.
+
+40
+00:02:28,960 --> 00:02:32,374
+Với bộ luyện tập tùy chỉnh, có thể chọn một mẫu riêng.
+
+41
+00:02:32,374 --> 00:02:37,224
+Ví dụ này chọn Part năm để soạn câu hoàn thành câu tiếng Anh, rồi tải Mẫu
+Word.
+
+42
+00:02:38,000 --> 00:02:39,959
+Dùng đúng mẫu Word của hệ thống.
+
+43
+00:02:39,959 --> 00:02:44,809
+Khi soạn, giữ dòng nhận diện và các nhãn, điền nội dung vào cột bên phải.
+
+44
+00:02:44,809 --> 00:02:48,295
+Ở đây, mình dùng các câu minh họa có sẵn trong mẫu.
+
+45
+00:02:49,040 --> 00:02:50,272
+Bấm Import Word.
+
+46
+00:02:50,272 --> 00:02:53,304
+Đọc thông báo xác nhận vì phần trùng sẽ được cập nhật.
+
+47
+00:02:53,304 --> 00:02:59,208
+Sau khi nhập, xem thông báo số phần tạo hoặc cập nhật và kiểm lại nội
+dung trong danh sách bên dưới.
+

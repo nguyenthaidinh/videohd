@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:03,477
+Trong Học vụ Academic, vào TT Ngoại ngữ và chọn Lớp học.
+
+2
+00:00:03,537 --> 00:00:07,534
+Bấm Thêm lớp để mở biểu mẫu.
+
+3
+00:00:07,725 --> 00:00:12,381
+Chọn khóa học đã có. Nếu chưa có, bấm Tạo khóa học ngay trong biểu mẫu.
+
+4
+00:00:12,441 --> 00:00:16,916
+Nhập mã và tên khóa học, rồi bấm Tạo và chọn.
+
+5
+00:00:17,029 --> 00:00:22,271
+Kiểm tra tên lớp gợi ý. Tìm và chọn giảng viên đã có trong danh sách trung tâm.
+
+6
+00:00:22,331 --> 00:00:27,864
+Chọn ngày bắt đầu nếu đã chốt. Mở Tùy chọn thêm để kiểm tra mã lớp và sĩ số.
+
+7
+00:00:27,924 --> 00:00:32,427
+Bấm Tạo lớp. Hệ thống mở trang quản lý của lớp vừa lưu.
+
+8
+00:00:32,549 --> 00:00:36,611
+Tại trang lớp, bấm Ghi danh. Khóa học và lớp đã được chọn sẵn.
+
+9
+00:00:36,671 --> 00:00:40,739
+Tìm theo mã hoặc tên. Chọn đúng hồ sơ học viên trong kết quả.
+
+10
+00:00:40,799 --> 00:00:45,752
+Kiểm tra lớp, ngày ghi danh và trạng thái. Bấm Ghi danh để mở phiếu xác nhận.
+
+11
+00:00:45,865 --> 00:00:50,810
+Nếu học viên chưa có hồ sơ, mở lại Ghi danh và chọn Thêm học viên mới.
+
+12
+00:00:50,870 --> 00:00:55,528
+Nhập họ tên, điện thoại, email, ngày sinh và giới tính. Có thể để trống mã.
+
+13
+00:00:55,588 --> 00:01:00,540
+Bấm Thêm và chọn để lưu hồ sơ và đưa học viên vào biểu mẫu ghi danh.
+
+14
+00:01:00,600 --> 00:01:04,672
+Đối chiếu lại học viên và lớp, rồi bấm Ghi danh để hoàn tất.
+
+15
+00:01:04,774 --> 00:01:11,311
+Quay về trang lớp. Mở DS học viên để đối chiếu những người vừa ghi danh.
+
+16
+00:01:11,426 --> 00:01:16,242
+Từ trang lớp, bấm Thêm lịch để bắt đầu xếp lịch. Kiểm tra lớp đã chọn.
+
+17
+00:01:16,302 --> 00:01:20,658
+Trong Lịch mẫu/lặp, chọn thứ, giờ bắt đầu, giờ kết thúc và hình thức học.
+
+18
+00:01:20,718 --> 00:01:25,916
+Bấm Tạo và đối chiếu lịch vừa lưu của lớp.

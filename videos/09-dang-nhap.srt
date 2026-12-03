@@ -1,0 +1,27 @@
+1
+00:00:00,150 --> 00:00:03,603
+Mở website Ms Huỳnh English và vào trang đăng nhập.
+
+2
+00:00:03,683 --> 00:00:07,136
+Giảng viên sử dụng tài khoản do trung tâm cấp.
+
+3
+00:00:07,766 --> 00:00:11,210
+Nhập tên đăng nhập hoặc email, rồi nhập mật khẩu.
+
+4
+00:00:11,290 --> 00:00:14,770
+Khi dùng máy chung, hãy bỏ chọn Ghi nhớ đăng nhập.
+
+5
+00:00:15,400 --> 00:00:29,369
+Bấm Đăng nhập. Trong LMS, mở khu vực Giảng viên và kiểm tra lớp được giao.
+
+6
+00:00:29,449 --> 00:00:39,905
+Nếu thiếu lớp, liên hệ trung tâm để kiểm tra phân công.
+
+7
+00:00:40,535 --> 00:01:01,570
+Khi sử dụng xong, bấm Đăng xuất để kết thúc phiên.

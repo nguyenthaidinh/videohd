@@ -1,0 +1,665 @@
+﻿1
+00:00:00,200 --> 00:00:02,395
+Đề ngoại ngữ, dạng Flashcards.
+
+2
+00:00:02,395 --> 00:00:07,718
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+3
+00:00:08,480 --> 00:00:12,948
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+4
+00:00:12,948 --> 00:00:15,162
+Mỗi mục được nhập trong một khối riêng.
+
+5
+00:00:15,920 --> 00:00:17,970
+Điền chữ ở cả hai mặt thẻ.
+
+6
+00:00:17,970 --> 00:00:22,002
+Ví dụ, mặt trước là từ tiếng Anh và mặt sau là nghĩa tiếng Việt.
+
+7
+00:00:22,002 --> 00:00:23,906
+Có thể bổ sung ảnh cho từng mặt.
+
+8
+00:00:24,680 --> 00:00:27,494
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+9
+00:00:27,494 --> 00:00:34,071
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+10
+00:00:34,840 --> 00:00:37,545
+Đề ngoại ngữ, dạng Ghép từ với nghĩa.
+
+11
+00:00:37,545 --> 00:00:42,867
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+12
+00:00:43,640 --> 00:00:48,108
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+13
+00:00:48,108 --> 00:00:50,322
+Mỗi mục được nhập trong một khối riêng.
+
+14
+00:00:51,080 --> 00:00:54,748
+Mỗi cặp gồm một từ hoặc cụm từ và một nghĩa tương ứng.
+
+15
+00:00:54,748 --> 00:00:58,198
+Khi có nhiều cặp, học viên ghép từng từ với đúng nghĩa.
+
+16
+00:00:58,960 --> 00:01:01,774
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+17
+00:01:01,774 --> 00:01:08,351
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+18
+00:01:09,120 --> 00:01:11,770
+Đề ngoại ngữ, dạng Ghép từ với hình.
+
+19
+00:01:11,770 --> 00:01:17,093
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+20
+00:01:17,840 --> 00:01:22,308
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+21
+00:01:22,308 --> 00:01:24,522
+Mỗi mục được nhập trong một khối riêng.
+
+22
+00:01:25,280 --> 00:01:27,712
+Nhập từ rồi gắn đúng hình tương ứng.
+
+23
+00:01:27,712 --> 00:01:30,707
+Có thể tải ảnh từ máy hoặc dùng liên kết ảnh.
+
+24
+00:01:31,480 --> 00:01:33,221
+Kiểm tra đúng hình vừa chọn.
+
+25
+00:01:33,221 --> 00:01:37,435
+Khi lưu thành công, mở Xem trước để kiểm lại ảnh đã gắn vào câu.
+
+26
+00:01:37,435 --> 00:01:42,375
+Nếu hệ thống báo lỗi ở bước lưu, kiểm tra tệp ảnh và kết nối kho Media.
+
+27
+00:01:43,120 --> 00:01:46,006
+Đề ngoại ngữ, dạng Điền từ vào chỗ trống.
+
+28
+00:01:46,006 --> 00:01:51,329
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+29
+00:01:52,080 --> 00:01:56,548
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+30
+00:01:56,548 --> 00:01:58,762
+Mỗi mục được nhập trong một khối riêng.
+
+31
+00:01:59,520 --> 00:02:02,570
+Đặt ba dấu gạch dưới ở nơi học viên cần điền.
+
+32
+00:02:02,570 --> 00:02:04,675
+Nhập từ đúng vào ô Đáp án đúng.
+
+33
+00:02:05,440 --> 00:02:08,254
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+34
+00:02:08,254 --> 00:02:14,831
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+35
+00:02:15,600 --> 00:02:17,686
+Đề ngoại ngữ, dạng Trắc nghiệm.
+
+36
+00:02:17,686 --> 00:02:23,009
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+37
+00:02:23,760 --> 00:02:28,228
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+38
+00:02:28,228 --> 00:02:30,442
+Mỗi mục được nhập trong một khối riêng.
+
+39
+00:02:31,200 --> 00:02:32,777
+Chọn cách trả lời phù hợp.
+
+40
+00:02:32,777 --> 00:02:37,882
+Với một đáp án, nhập các phương án rồi đánh dấu vào vòng tròn trước
+phương án đúng.
+
+41
+00:02:37,882 --> 00:02:42,095
+Với nhiều đáp án, chọn chế độ tương ứng và tích các phương án đúng.
+
+42
+00:02:42,840 --> 00:02:45,654
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+43
+00:02:45,654 --> 00:02:52,231
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+44
+00:02:53,000 --> 00:02:55,450
+Đề ngoại ngữ, dạng Sắp xếp từ.
+
+45
+00:02:55,450 --> 00:03:00,773
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+46
+00:03:01,520 --> 00:03:05,988
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+47
+00:03:05,988 --> 00:03:08,202
+Mỗi mục được nhập trong một khối riêng.
+
+48
+00:03:08,960 --> 00:03:11,428
+Nhập một câu hoàn chỉnh theo thứ tự đúng.
+
+49
+00:03:11,428 --> 00:03:15,205
+Hệ thống tách câu thành các thẻ từ để học viên sắp xếp lại.
+
+50
+00:03:15,960 --> 00:03:18,774
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+51
+00:03:18,774 --> 00:03:25,351
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+52
+00:03:26,120 --> 00:03:28,370
+Đề ngoại ngữ, dạng Nghe và viết.
+
+53
+00:03:28,370 --> 00:03:33,693
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+54
+00:03:34,440 --> 00:03:38,908
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+55
+00:03:38,908 --> 00:03:41,122
+Mỗi mục được nhập trong một khối riêng.
+
+56
+00:03:41,880 --> 00:03:45,712
+Trong Audio của câu, chọn Tải MP3 rồi chọn tệp.
+
+57
+00:03:45,712 --> 00:03:48,380
+Nhập nguyên văn câu mà học viên cần viết lại.
+
+58
+00:03:49,120 --> 00:03:52,461
+Tệp MP3 vừa chọn đã nghe thử được trong biểu mẫu.
+
+59
+00:03:52,461 --> 00:03:59,584
+Môi trường quay chưa cấu hình chỗ lưu tệp, nên ở ví dụ này mình chọn Dán
+URL và dùng một liên kết âm thanh minh họa.
+
+60
+00:04:00,360 --> 00:04:03,174
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+61
+00:04:03,174 --> 00:04:09,751
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+62
+00:04:10,520 --> 00:04:12,879
+Đề ngoại ngữ, dạng Nghe và chọn.
+
+63
+00:04:12,879 --> 00:04:18,202
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+64
+00:04:18,960 --> 00:04:23,428
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+65
+00:04:23,428 --> 00:04:25,642
+Mỗi mục được nhập trong một khối riêng.
+
+66
+00:04:26,400 --> 00:04:31,632
+Tải audio cho câu, nhập câu hỏi và các phương án, rồi đánh dấu đáp án
+đúng.
+
+67
+00:04:31,632 --> 00:04:33,100
+Nghe thử trước khi lưu.
+
+68
+00:04:33,840 --> 00:04:37,181
+Tệp MP3 vừa chọn đã nghe thử được trong biểu mẫu.
+
+69
+00:04:37,181 --> 00:04:44,304
+Môi trường quay chưa cấu hình chỗ lưu tệp, nên ở ví dụ này mình chọn Dán
+URL và dùng một liên kết âm thanh minh họa.
+
+70
+00:04:45,080 --> 00:04:47,894
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+71
+00:04:47,894 --> 00:04:54,471
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
+72
+00:04:55,240 --> 00:04:57,726
+Đề ngoại ngữ, dạng Nghe và tóm tắt.
+
+73
+00:04:57,726 --> 00:05:03,049
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+74
+00:05:03,800 --> 00:05:05,159
+Bấm Tạo bộ đề.
+
+75
+00:05:05,159 --> 00:05:10,009
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+76
+00:05:10,009 --> 00:05:13,495
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+77
+00:05:14,240 --> 00:05:17,017
+Gắn audio và ghi rõ yêu cầu tóm tắt.
+
+78
+00:05:17,017 --> 00:05:20,631
+Ô ghi chú chấm dành để ghi các ý chính giáo viên mong đợi.
+
+79
+00:05:20,631 --> 00:05:26,226
+Trong ví dụ Word, hãy thay liên kết mẫu bằng URL audio có thể mở trước
+khi dùng đề.
+
+80
+00:05:26,226 --> 00:05:28,676
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+81
+00:05:28,676 --> 00:05:31,490
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+82
+00:05:32,240 --> 00:05:34,363
+Kiểm tra thông báo số câu đã thêm.
+
+83
+00:05:34,363 --> 00:05:39,976
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+84
+00:05:40,720 --> 00:05:43,588
+Đề ngoại ngữ, dạng Luyện nói theo chủ đề.
+
+85
+00:05:43,588 --> 00:05:48,911
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+86
+00:05:49,680 --> 00:05:51,039
+Bấm Tạo bộ đề.
+
+87
+00:05:51,039 --> 00:05:55,889
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+88
+00:05:55,889 --> 00:05:59,375
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+89
+00:06:00,120 --> 00:06:02,170
+Nhập câu hỏi hoặc chủ đề nói.
+
+90
+00:06:02,170 --> 00:06:05,784
+Thêm các ý mong đợi vào phần gợi ý trả lời cho giáo viên.
+
+91
+00:06:05,784 --> 00:06:08,234
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+92
+00:06:08,234 --> 00:06:11,047
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+93
+00:06:11,800 --> 00:06:13,923
+Kiểm tra thông báo số câu đã thêm.
+
+94
+00:06:13,923 --> 00:06:19,536
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+95
+00:06:20,280 --> 00:06:22,803
+Đề ngoại ngữ, dạng Đóng vai hội thoại.
+
+96
+00:06:22,803 --> 00:06:28,125
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+97
+00:06:28,880 --> 00:06:30,239
+Bấm Tạo bộ đề.
+
+98
+00:06:30,239 --> 00:06:35,089
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+99
+00:06:35,089 --> 00:06:38,575
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+100
+00:06:39,320 --> 00:06:43,134
+Mô tả tình huống, phân vai và ghi nhiệm vụ của từng người.
+
+101
+00:06:43,134 --> 00:06:45,947
+Có thể nhập hội thoại mẫu để giáo viên tham khảo.
+
+102
+00:06:45,947 --> 00:06:48,397
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+103
+00:06:48,397 --> 00:06:51,211
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+104
+00:06:51,960 --> 00:06:54,083
+Kiểm tra thông báo số câu đã thêm.
+
+105
+00:06:54,083 --> 00:06:59,696
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+106
+00:07:00,440 --> 00:07:02,563
+Đề ngoại ngữ, dạng Đọc hiểu.
+
+107
+00:07:02,563 --> 00:07:07,885
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+108
+00:07:08,640 --> 00:07:09,999
+Bấm Tạo bộ đề.
+
+109
+00:07:09,999 --> 00:07:14,849
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+110
+00:07:14,849 --> 00:07:18,335
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+111
+00:07:19,080 --> 00:07:22,348
+Lưu đoạn đọc trong thông tin đề, rồi nhập câu hỏi.
+
+112
+00:07:22,348 --> 00:07:27,053
+Chọn cách trả lời theo nhu cầu, chẳng hạn trắc nghiệm hoặc tự nhập đáp
+án.
+
+113
+00:07:27,053 --> 00:07:29,503
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+114
+00:07:29,503 --> 00:07:32,316
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+115
+00:07:33,080 --> 00:07:35,203
+Kiểm tra thông báo số câu đã thêm.
+
+116
+00:07:35,203 --> 00:07:40,816
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+117
+00:07:41,560 --> 00:07:43,701
+Đề ngoại ngữ, dạng Viết ngắn.
+
+118
+00:07:43,701 --> 00:07:49,024
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+119
+00:07:49,800 --> 00:07:51,159
+Bấm Tạo bộ đề.
+
+120
+00:07:51,159 --> 00:07:56,009
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+121
+00:07:56,009 --> 00:07:59,495
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+122
+00:08:00,240 --> 00:08:03,490
+Nhập yêu cầu viết đủ rõ về chủ đề và độ dài.
+
+123
+00:08:03,490 --> 00:08:07,013
+Có thể thêm bài mẫu hoặc tiêu chí để giáo viên tham khảo.
+
+124
+00:08:07,013 --> 00:08:09,463
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+125
+00:08:09,463 --> 00:08:12,276
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+126
+00:08:13,040 --> 00:08:15,163
+Kiểm tra thông báo số câu đã thêm.
+
+127
+00:08:15,163 --> 00:08:20,776
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+128
+00:08:21,520 --> 00:08:24,006
+Đề ngoại ngữ, dạng Đọc và tóm tắt.
+
+129
+00:08:24,006 --> 00:08:29,329
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+130
+00:08:30,080 --> 00:08:31,439
+Bấm Tạo bộ đề.
+
+131
+00:08:31,439 --> 00:08:36,289
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+132
+00:08:36,289 --> 00:08:39,775
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+133
+00:08:40,520 --> 00:08:44,225
+Lưu bài đọc trong thông tin đề, rồi nhập yêu cầu tóm tắt.
+
+134
+00:08:44,225 --> 00:08:47,184
+Ghi các ý chính cần có vào phần ghi chú chấm.
+
+135
+00:08:47,184 --> 00:08:49,634
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+136
+00:08:49,634 --> 00:08:52,447
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+137
+00:08:53,200 --> 00:08:55,323
+Kiểm tra thông báo số câu đã thêm.
+
+138
+00:08:55,323 --> 00:09:00,936
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+139
+00:09:01,680 --> 00:09:04,330
+Đề ngoại ngữ, dạng Tóm tắt theo ảnh.
+
+140
+00:09:04,330 --> 00:09:09,653
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+141
+00:09:10,400 --> 00:09:11,759
+Bấm Tạo bộ đề.
+
+142
+00:09:11,759 --> 00:09:16,609
+Ở vùng soạn câu hỏi, chọn Nhập Excel hoặc Word, rồi bấm Tải mẫu Word.
+
+143
+00:09:16,609 --> 00:09:20,095
+Giữ các nhãn của mẫu và thay nội dung trong cột bên phải.
+
+144
+00:09:20,840 --> 00:09:24,072
+Gắn hình, nhập yêu cầu quan sát và mô tả.
+
+145
+00:09:24,072 --> 00:09:27,867
+Có thể ghi các ý cần có trong bài tóm tắt để dùng khi chấm.
+
+146
+00:09:27,867 --> 00:09:30,317
+Chọn tệp Word đã soạn rồi bấm Nhập Word.
+
+147
+00:09:30,317 --> 00:09:33,131
+Ví dụ này sử dụng nội dung có sẵn trong mẫu.
+
+148
+00:09:33,880 --> 00:09:36,003
+Kiểm tra thông báo số câu đã thêm.
+
+149
+00:09:36,003 --> 00:09:41,616
+Về danh sách đề, chọn Preview của bộ đề vừa tạo để xem nội dung theo giao
+diện học viên.
+
+150
+00:09:42,360 --> 00:09:44,792
+Đề ngoại ngữ, dạng Sửa lỗi câu.
+
+151
+00:09:44,792 --> 00:09:50,115
+Chọn Tạo bộ đề, đặt tên đề, chọn Dạng câu hỏi, kỹ năng và trình độ phù
+hợp.
+
+152
+00:09:50,880 --> 00:09:55,348
+Sau khi bấm Tạo bộ đề, chọn nút thêm mục đầu tiên để bắt đầu soạn.
+
+153
+00:09:55,348 --> 00:09:57,562
+Mỗi mục được nhập trong một khối riêng.
+
+154
+00:09:58,320 --> 00:10:02,443
+Nhập câu có lỗi ở ô đầu và phiên bản đã sửa ở ô Câu đúng.
+
+155
+00:10:02,443 --> 00:10:04,438
+Học viên sẽ tự viết lại câu.
+
+156
+00:10:05,200 --> 00:10:08,014
+Kiểm tra nội dung và bấm nút Lưu của vùng soạn.
+
+157
+00:10:08,014 --> 00:10:14,591
+Khi có thông báo đã lưu, quay về danh sách và dùng Preview của đề để kiểm
+tra cách học viên nhìn thấy nội dung.
+
